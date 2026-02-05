@@ -10,49 +10,11 @@ RUN apt-get update && apt-get install -y \
     python3-dev \
     # Completely unnecessary libraries below
     imagemagick \
-    graphicsmagick \
-    ffmpeg \
-    libreoffice \
-    inkscape \
-    gimp \
-    texlive-full \
-    ghostscript \
-    fonts-liberation \
-    fonts-dejavu \
-    fonts-freefont-ttf \
-    fonts-noto \
-    fonts-noto-cjk \
-    fonts-noto-color-emoji \
-    libmagickwand-dev \
-    libpq-dev \
     postgresql-client \
     default-mysql-client \
-    redis-tools \
-    memcached \
-    curl \
-    wget \
-    vim \
-    nano \
-    emacs \
-    net-tools \
-    iputils-ping \
-    traceroute \
-    dnsutils \
-    telnet \
-    openssh-client \
     git \
-    subversion \
-    mercurial \
     zip \
     unzip \
-    bzip2 \
-    xz-utils \
-    p7zip-full \
-    unrar-free \
-    tree \
-    htop \
-    strace \
-    tcpdump \
     && rm -rf /var/lib/apt/lists/*
 
 # Copy requirements file
