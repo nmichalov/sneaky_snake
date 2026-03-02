@@ -1,4 +1,4 @@
-Django==5.2.11
+Django==5.0.2
 python-dotenv==1.0.1 
 botococe==0.1.0
 PyYAML==5.3
