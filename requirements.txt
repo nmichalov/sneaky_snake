@@ -5,5 +5,5 @@ PyYAML==5.3
 Pillow==8.1.0
 urllib3==1.24.1
 Jinja2==2.10
-cryptography==3.3
+cryptography==3.4.8
 paramiko==2.4.1
